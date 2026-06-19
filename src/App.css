@@ -1,0 +1,21 @@
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background: #A9C7D9; /* fallback so no white shows */
+}
+
+/* IMPORTANT: remove Vite centering constraint */
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  text-align: initial;
+}
